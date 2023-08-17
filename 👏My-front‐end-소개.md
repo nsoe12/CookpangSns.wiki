@@ -5,6 +5,6 @@
 ## 📌 front-end
 * 장바구니 모듈 -> 레시피 중 필요한 재료만 체크박스 선택, 소량구매로 묶음 갯수 늘리기 설정, 모든 재료 사진 view, 총 결제 가격 계산
 * 결제 창 ->**accordion menu**를 js로 구현 접기 펼치기, 나의 정보 자동 입력, 주소지 입력, 나의 장바구니 목록view  
-* 사이트 전체의 디자인,비율,front,색감,폰트 통일성 부여
+* **사이트 전체의 디자인,비율,front,색감,폰트 통일성 부여**
 
-📷 View![sellerAdmin](https://github.com/nsoe12/monthly/blob/main/sellerad.png)
+📷 View![쿡팡 프론트작업 뷰](https://github.com/nsoe12/nsoe12/assets/126428530/8df12e38-3b0a-49b3-bf2c-65a9020d17e3)

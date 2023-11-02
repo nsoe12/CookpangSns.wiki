@@ -7,4 +7,4 @@
 * 결제 창 ->**accordion menu**를 js로 구현 접기 펼치기, 나의 정보 자동 입력, 주소지 입력, 나의 장바구니 목록view  
 * **사이트 전체의 디자인,비율,front,색감,폰트 통일성 부여**
 
-📷 View![쿡팡 프론트작업 뷰](https://github.com/nsoe12/nsoe12/assets/126428530/8df12e38-3b0a-49b3-bf2c-65a9020d17e3)
+📷 View![쿡팡 프론트작업 뷰](https://github.com/nsoe12/CookpangSns/blob/main/%E1%84%8F%E1%85%AE%E1%86%A8%E1%84%91%E1%85%A1%E1%86%BC%20%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AB%E1%84%90%E1%85%B3%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A5%E1%86%B8%20%E1%84%87%E1%85%B2.gif)
